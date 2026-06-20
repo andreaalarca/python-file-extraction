@@ -1,0 +1,3 @@
+Hello, this is my first simple extraction of different files using Python.
+Customer: Juan
+Sales: 1500

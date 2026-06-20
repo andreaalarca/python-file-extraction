@@ -1,0 +1,25 @@
+[
+  {
+    "customer_id": 1,
+    "name": "Juan Dela Cruz",
+    "email": "juan@example.com",
+    "total_sales": 1500
+  },
+  {
+    "customer_id": 2,
+    "name": "Maria Santos",
+    "email": "maria@example.com"
+  },
+  {
+    "customer_id": 3,
+    "name": "Lourisse Andrea Alarca",
+    "email": "andrea@example.com",
+    "total_sales": 1111
+  },
+  {
+    "customer_id": 4,
+    "name": "Ezekiel Mojica",
+    "email": "ezekiel@example.com",
+    "total_sales": 1111
+  }
+]
